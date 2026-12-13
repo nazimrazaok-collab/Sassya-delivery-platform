@@ -5,7 +5,7 @@ a{color:#15803d}button{cursor:pointer}
 .hero{background:linear-gradient(160deg,#071a12,#14532d 70%);color:#fff;padding:20px 16px 8px}
 .hero h1{margin:4px 0;font-size:clamp(26px,6vw,44px);line-height:1.05}
 .hero p{color:#bbf7d0;margin:6px 0 10px;max-width:640px}
-.hero3d{height:230px;width:100%}.hero3d canvas{display:block}
+.hero3d{height:clamp(270px,40vw,400px);width:100%;border-radius:16px;overflow:hidden}.hero3d canvas{display:block}
 .hero-fallback{height:160px;display:grid;place-items:center;font-size:24px;background:rgba(255,255,255,.08);border-radius:16px}
 .badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
 .badge.demo{background:#fef3c7;color:#92400e}.badge.live{background:#dcfce7;color:#166534}
